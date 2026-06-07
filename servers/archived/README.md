@@ -1,6 +1,6 @@
 # APPROOV ASP.Net TOKEN CHECK
 
-This repository demonstrates a basic integration of an Approov token check with ASP.Net Core 2.0. Thanks to Jon Hilton for [this great blog](https://jonhilton.net/security/apis/secure-your-asp.net-core-2.0-api-part-2---jwt-bearer-authentication/) which formed the basis for this example.
+This repository demonstrates a basic integration of an Approov token check with ASP.Net Core 2.0. Thanks to Jon Hilton for [this great blog](https://approov.io/blog/checking-approov-tokens-in-asp.net-core-2.0) which formed the basis for this example.
 
 ## TOC
 
